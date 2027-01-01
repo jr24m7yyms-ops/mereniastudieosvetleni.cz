@@ -8,6 +8,8 @@
 <meta name="theme-color" content="#050b14">
 <meta name="author" content="Mgr. et BcA. Jaromír Vavroch">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/photos/hero-building-1280.webp" type="image/webp" media="(max-width: 760px)">
+<link rel="preload" as="image" href="assets/photos/hero-building.jpg" media="(min-width: 761px)">
 <title>Certifikované měření osvětlení a světelné studie | Vavroch</title>
 
 <script type="application/ld+json">
@@ -93,6 +95,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .btn.primary:hover{background:#ffda4d;border-color:#ffda4d}
 .hero{scroll-margin-top:calc(4rem + 64px);padding-block:0;position:relative;isolation:isolate;min-height:390px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
 .hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:url('assets/photos/hero-building.jpg');background-size:cover;background-position:center 53%}
+@media (max-width:760px){.hero::before{background-image:image-set(url('assets/photos/hero-building-1280.webp') type('image/webp'),url('assets/photos/hero-building.jpg') type('image/jpeg'))}}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,8,15,.98) 0%,rgba(3,8,15,.89) 42%,rgba(3,8,15,.35) 67%,rgba(3,8,15,.12) 100%),linear-gradient(0deg,rgba(3,8,15,.38),transparent 45%);transition:opacity .3s}
 .hero-content{padding:clamp(44px,5vw,78px) 0;max-width:min(41rem,880px);overflow-wrap:anywhere}
 .hero .eyebrow,.hero h2,.service-card h3{text-wrap:balance}
@@ -240,19 +243,19 @@ body.light-on .hero::after{opacity:.88}
     <div class="services-grid">
       <article class="service-card">
         <a class="service-card-link" href="mereni-umeleho-osvetleni.html" aria-labelledby="sluzba-mereni-umeleho-osvetleni">
-        <img src="assets/photos/artificial-lighting-original.jpg" alt="Kancelářský interiér s prosklenými příčkami a závěsným osvětlením" width="1200" height="801" loading="lazy" decoding="async">
+        <img src="assets/photos/artificial-lighting-original.jpg" srcset="assets/photos/artificial-lighting-original-720.webp 720w, assets/photos/artificial-lighting-original-960.webp 960w, assets/photos/artificial-lighting-original.jpg 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" alt="Kancelářský interiér s prosklenými příčkami a závěsným osvětlením" width="1200" height="801" loading="lazy" decoding="async">
         <div class="card-content"><div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 16.5c0-2.4-3-3.5-3-7a6.5 6.5 0 0 1 13 0c0 3.5-3 4.6-3 7Z"/><path d="M9 19h6M10.5 21.5h3"/></svg></div><h3 id="sluzba-mereni-umeleho-osvetleni">Měření umělého osvětlení</h3><p>Měření osvětlenosti na pracovištích, ve výrobních halách, kancelářích, školách i veřejných prostorech podle příslušných požadavků a norem (ČSN EN <span class="standard-code">12464-1</span> a ČSN EN <span class="standard-code">12464-2</span>).</p></div>
         </a>
       </article>
       <article class="service-card">
         <a class="service-card-link" href="mereni-nouzoveho-osvetleni.html" aria-labelledby="sluzba-mereni-nouzoveho-osvetleni">
-        <img style="object-position:50% 25%" src="assets/photos/emergency-exit-v2.jpg" alt="Zelené nouzové značení nad únikovými dveřmi" width="1200" height="1378" loading="lazy" decoding="async">
+        <img style="object-position:50% 25%" src="assets/photos/emergency-exit-v2.jpg" srcset="assets/photos/emergency-exit-v2-720.webp 720w, assets/photos/emergency-exit-v2-960.webp 960w, assets/photos/emergency-exit-v2.jpg 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" alt="Zelené nouzové značení nad únikovými dveřmi" width="1200" height="1378" loading="lazy" decoding="async">
         <div class="card-content"><div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="1.2" stroke-width="1.8"/><path d="M5.5 12h11.8" stroke-width="2.5"/><path d="m13 7.5 4.5 4.5-4.5 4.5" stroke-width="2.5"/></svg></div><h3 id="sluzba-mereni-nouzoveho-osvetleni">Měření nouzového osvětlení</h3><p>Měření osvětlenosti únikových cest, schodišť a dalších určených míst v nouzovém režimu podle ČSN EN 1838.</p></div>
         </a>
       </article>
       <article class="service-card">
         <a class="service-card-link" href="studie-osvetleni.html" aria-labelledby="sluzba-studie-osvetleni">
-        <img src="assets/photos/lighting-design.jpg" alt="Závěsná svítidla a teplé osvětlení moderního interiéru" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="assets/photos/lighting-design.jpg" srcset="assets/photos/lighting-design-720.webp 720w, assets/photos/lighting-design-960.webp 960w, assets/photos/lighting-design.jpg 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" alt="Závěsná svítidla a teplé osvětlení moderního interiéru" width="1200" height="800" loading="lazy" decoding="async">
         <div class="card-content">
           <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h11l5 5v13H4zM15 3v5h5"/><path d="M8 13h8M8 17h6M8 9h3"/></svg></div>
           <h3 id="sluzba-studie-osvetleni">Studie osvětlení</h3>
@@ -263,7 +266,7 @@ body.light-on .hero::after{opacity:.88}
       </article>
       <article class="service-card">
         <a class="service-card-link" href="studie-rusiveho-svetla.html" aria-labelledby="sluzba-studie-rusiveho-svetla">
-        <img src="assets/photos/obtrusive-light.jpg" alt="Pouliční svítidla osvětlující noční ulici" width="1200" height="1800" loading="lazy" decoding="async">
+        <img src="assets/photos/obtrusive-light.jpg" srcset="assets/photos/obtrusive-light-720.webp 720w, assets/photos/obtrusive-light-960.webp 960w, assets/photos/obtrusive-light.jpg 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" alt="Pouliční svítidla osvětlující noční ulici" width="1200" height="1800" loading="lazy" decoding="async">
         <div class="card-content"><div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 7 2-2 7-7-2Z"/><path d="m10 9 10-2m-11 5 8 7m-6-8 9 3M5 13v8M2 21h6"/></svg></div><h3 id="sluzba-studie-rusiveho-svetla">Studie rušivého světla</h3><p>Posouzení vlivu světelných reklam, osvětlených firemních log a dalšího venkovního osvětlení na okolí. Výpočty a návrhy opatření podle ČSN 36 0459.</p></div>
         </a>
       </article>
